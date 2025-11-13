@@ -8,6 +8,8 @@ void main() {
     int age = int.parse(saisie!);
     print("Votre âge est $age");
   } on FormatException {
-    print("Format invalide !");
+    print("Erreur!");
+  } finally {
+    print("fin d'operation");
   }
 }
